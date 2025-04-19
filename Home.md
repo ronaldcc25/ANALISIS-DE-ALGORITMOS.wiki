@@ -22,10 +22,23 @@
 **ALGORITMOS DE MULTIPLICACION**
 1. Multiplicación Americana
    * También conocida como la multiplicación estándar o tradicional, es el método más común que se enseña en América Latina y EE.UU. desde la escuela primaria.
->       123
-   ×   45
-  ________
-     615    ← 123 × 5
-+ 4920     ← 123 × 40 (123 × 4, desplazado una posición)
-________
+
+```
+    123
+  ×  45
+  ______
+    615     ← 123 × 5
+ + 4920     ← 123 × 40
+  ______
    5535
+```
+2. Multiplicación Inglesa
+   * Este método también se llama a veces multiplicación por factorización o algoritmo extendido inglés. Es una variante del método tradicional, pero más desglosado, usado para enseñar comprensión del proceso
+
+```
+23 × 14 = (20 + 3) × (10 + 4)
+
+= 20×10 + 20×4 + 3×10 + 3×4
+= 200 + 80 + 30 + 12
+= 322
+```
